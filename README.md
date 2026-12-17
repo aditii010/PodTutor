@@ -1,4 +1,4 @@
- PodTutor - AI-Powered Interactive Podcast Generator
+# PodTutor: interactive podcasts from PDF textbooks
 
 > Transform any PDF textbook into an engaging, interactive podcast with real-time AI-powered Q&A capabilities.
 
@@ -22,7 +22,7 @@ PodTutor revolutionizes learning by converting dense educational PDFs into dynam
 
 ---
 
-## Demo
+## Quick look
 
 **Try it yourself:**
 ```bash
