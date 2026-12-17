@@ -353,6 +353,11 @@ git push origin feature/amazing-feature
 
 **Made with ❤️ and 🤖 by Aditi**
 
-[⬆ Back to Top](#-podtutor---ai-powered-interactive-podcast-generator)
+[Back to top](#podtutor-interactive-podcasts-from-pdf-textbooks)
 
 </div>
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
