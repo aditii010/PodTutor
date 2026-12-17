@@ -5,7 +5,6 @@
 [![Python](https://img.shields.io/badge/Python-3.13-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-00C7B7.svg)](https://fastapi.tiangolo.com/)
 [![Ollama](https://img.shields.io/badge/Ollama-Llama%202-FF6B6B.svg)](https://ollama.ai/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 
 ##  Overview
@@ -25,12 +24,10 @@ PodTutor revolutionizes learning by converting dense educational PDFs into dynam
 
 ## Demo
 
-![PodTutor Demo](demo.gif)
-
 **Try it yourself:**
 ```bash
-git clone https://github.com/yourusername/podtutor.git
-cd podtutor
+git clone https://github.com/aditii010/PodTutor.git
+cd PodTutor
 # Follow Quick Start below
 ```
 
@@ -98,8 +95,8 @@ cd podtutor
 ### Installation
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/podtutor.git
-cd podtutor
+git clone https://github.com/aditii010/PodTutor.git
+cd PodTutor
 
 # 2. Create virtual environment
 python -m venv .venv
@@ -315,8 +312,8 @@ We welcome contributions! Here's how you can help:
 ### Development Setup
 ```bash
 # Fork the repo and clone your fork
-git clone https://github.com/yourusername/podtutor.git
-cd podtutor
+git clone https://github.com/aditii010/PodTutor.git
+cd PodTutor
 
 # Create feature branch
 git checkout -b feature/amazing-feature
